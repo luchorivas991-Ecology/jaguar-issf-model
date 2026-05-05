@@ -4,7 +4,7 @@ This project models jaguar (*Panthera onca*) habitat use in the Brazilian Pantan
 
 ---
 
-## 🧠 Overview
+Overview
 
 Using Step Selection Functions (SSF), this workflow integrates:
 
@@ -17,7 +17,7 @@ The project simulates climate warming scenarios (+2°C, +2.5°C, +3°C) to evalu
 
 ---
 
-## 🔄 Workflow
+#Workflow
 
 ### 1. Data preparation (R)
 
@@ -37,7 +37,7 @@ The project simulates climate warming scenarios (+2°C, +2.5°C, +3°C) to evalu
 A conditional logistic regression was used to compare used vs available steps:
 
 
-## ⚙️ Tools & Packages
+ Tools & Packages
 
 - QGIS (Model Designer)
 - R
@@ -50,7 +50,7 @@ A conditional logistic regression was used to compare used vs available steps:
 
 ---
 
-## 📦 Data
+Data
 
 GPS tracking data should be accessed via Movebank (subject to permissions).
 
